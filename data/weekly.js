@@ -514,3 +514,105 @@ W("Pasta e Fagioli","義式白豆蔬菜湯麵","Italian","soup healthy pasta one
   "8=Dice the onion, carrots and celery, mince the garlic and drain and rinse the beans.|8=Cook the vegetables in the olive oil until soft, then add the garlic, rosemary and chili flakes.|3=Add the tomatoes, beans and broth and bring to a boil; mash a cup of the beans against the pot to thicken the soup.|15=Simmer to blend the flavours.|10=Add the small pasta and cook until al dente, stirring now and then.|2=Season with salt and pepper and serve with grated parmesan and a drizzle of olive oil.",
   "洋蔥、紅蘿蔔和西洋芹切丁，蒜切末，白豆瀝乾洗淨。|用橄欖油將蔬菜炒軟，加入蒜末、迷迭香和辣椒碎。|加入番茄、白豆和高湯煮滾；用湯勺把約一杯白豆壓碎讓湯變濃稠。|小火燉煮讓味道融合。|加入小型義大利麵煮到彈牙，不時攪拌。|加鹽和胡椒調味，撒上帕瑪森起司、淋點橄欖油上桌。",
   "pasta e fagioli");
+// Week of 2026-11-30
+ZING({"milkfish belly":"虱目魚肚","pork liver":"豬肝","red food coloring":"紅色食用色素","green chili peppers":"青辣椒（糯米椒）","sand ginger powder":"沙薑粉","sliced beef":"火鍋牛肉片","sake":"清酒","bak kut teh spice pack":"肉骨茶藥材包","ghee":"印度酥油","cardamom":"小豆蔻粉","cashews":"腰果","raisins":"葡萄乾","molasses":"糖蜜","ground cloves":"丁香粉","applesauce":"蘋果泥"});
+W("Ginger Tangyuan (Red and White Rice Balls)","薑汁紅白小湯圓","Taiwanese","dessert festive kids",1,4,280,
+  "o:glutinous rice flour=2 cups;s:red food coloring=2 drops;v:ginger=2 in;s:brown sugar=1/2 cup",
+  "5=Stir about 3/4 cup warm water into the glutinous rice flour a little at a time and knead into a soft dough like earlobe texture.|3=Divide the dough in half and knead a drop or two of red food colouring into one half.|15=Roll both doughs into thin ropes, cut into small pieces and roll each into a marble-sized ball.|10=Smash and slice the ginger and boil it with 5 cups of water and the brown sugar to make the ginger syrup.|6=Cook the rice balls in a separate pot of boiling water until they float, then 1 minute more.|1=Scoop the rice balls into bowls and ladle the hot ginger syrup over them.",
+  "糯米粉分次加入約3/4杯溫水，揉成像耳垂般柔軟的糯米糰。|糯米糰分成兩半，其中一半揉入一兩滴紅色食用色素。|兩色麵糰搓成細長條，切小段後搓成彈珠大小的小湯圓。|老薑拍扁切片，加5杯水和黑糖煮成薑汁糖水。|另起一鍋滾水煮湯圓，浮起後再煮1分鐘。|湯圓撈入碗中，淋上熱薑汁糖水。",
+  "湯圓");
+W("Milkfish Belly Congee","虱目魚肚粥","Taiwanese","breakfast rice seafood healthy",1,4,320,
+  "p:milkfish belly=2 pieces;o:rice=2 cups;v:ginger=1 in;v:celery=1 stalks;v:scallion=2 stalks;v:shallot=3 whole;s:oil=2 tbsp;s:salt=1 tsp;s:white pepper=1/2 tsp",
+  "8=Slice the shallots thinly and fry them slowly in the oil until golden; keep the shallots and the oil.|3=Cut the milkfish belly into large pieces and julienne the ginger; dice the celery and slice the scallions.|10=Bring 6 cups of water with the ginger to a boil, add the cooked rice and simmer until the grains swell but stay whole.|4=Add the milkfish belly and cook gently until just opaque, without stirring too much.|2=Season with salt and white pepper and drizzle in a little shallot oil.|1=Serve topped with celery, scallion and fried shallots.",
+  "紅蔥頭切薄片，用油小火炸至金黃，油蔥酥和紅蔥油都留下備用。|虱目魚肚切大塊，薑切絲，芹菜切末，青蔥切蔥花。|6杯水加薑絲煮滾，放入白飯小火煮到米粒膨脹但仍保持完整。|放入虱目魚肚，小火煮到剛變白，不要過度攪拌。|加鹽和白胡椒調味，淋少許紅蔥油。|撒上芹菜末、蔥花和油蔥酥即可上桌。",
+  "虱目魚肚粥");
+W("Taiwanese Grilled Corn","烤玉米","Taiwanese","street snack kids",1,4,210,
+  "v:corn=4 whole;s:shacha sauce=2 tbsp;s:soy paste=3 tbsp;s:sugar=1 tbsp;v:garlic=2 cloves;s:chili powder=1/2 tsp;s:oil=1 tbsp",
+  "10=Boil the husked corn for about 10 minutes until just tender, then pat dry.|3=Mince the garlic and mix it with the shacha sauce, soy paste, sugar and 1 tablespoon of water to make the glaze.|15=Brush the corn with oil and grill or broil, turning often and brushing with the glaze three or four times until lightly charred and sticky.|1=Sprinkle with chili powder if you like it spicy and serve hot.",
+  "玉米去殼水煮約10分鐘至剛熟，擦乾。|蒜頭切末，和沙茶醬、醬油膏、糖及1大匙水拌成醬汁。|玉米刷上一層油，放烤架或烤箱炙烤，邊翻面邊刷醬三到四次，烤到微焦有光澤。|喜歡辣的撒上辣椒粉，趁熱享用。",
+  "烤玉米");
+W("Sesame Oil Pork Liver","麻油豬肝","Taiwanese","protein comfort",1,3,280,
+  "p:pork liver=12 oz;v:ginger=2 in;s:sesame oil=3 tbsp;s:rice wine=1/2 cup;s:soy sauce=1 tbsp;s:sugar=1/2 tsp;s:cornstarch=1 tbsp",
+  "10=Slice the pork liver about 1/4 in thick, soak in cold water to rinse out the blood, then drain and pat dry.|2=Toss the liver slices with the cornstarch so they stay tender.|5=Slice the ginger thinly and fry it in the sesame oil over low heat until the edges curl and turn golden.|2=Turn the heat to high, add the liver and stir-fry quickly until the outside changes colour.|2=Pour in the rice wine, soy sauce and sugar and simmer just until the liver is cooked through but still tender; serve at once.",
+  "豬肝切約0.6公分厚片，泡冷水洗去血水，瀝乾擦乾。|豬肝片裹上太白粉，口感更滑嫩。|老薑切薄片，用麻油小火煸到邊緣捲起、金黃。|轉大火，放入豬肝快速拌炒到表面變色。|倒入米酒、醬油和糖，煮到豬肝剛熟仍保持嫩度即可立刻上桌。",
+  "麻油豬肝");
+W("Pork and Pickled Mustard Noodle Soup","榨菜肉絲麵","Taiwanese","noodle soup comfort",1,4,430,
+  "o:wheat noodles=12 oz;p:pork shoulder=6 oz;v:preserved vegetable=3 oz;v:bok choy=4 whole;v:scallion=2 stalks;s:chicken broth=6 cups;s:soy sauce=1 tbsp;s:cornstarch=1 tsp;s:white pepper=1/4 tsp;s:oil=1 tbsp",
+  "5=Cut the pork into thin strips and toss with half the soy sauce and the cornstarch; rinse and shred the preserved mustard.|3=Stir-fry the pork in the oil until it changes colour, then add the preserved mustard and stir-fry 1 minute more.|5=Add the chicken broth and remaining soy sauce and bring to a simmer.|6=Meanwhile boil the noodles until just tender, adding the bok choy for the last minute, and drain.|2=Divide the noodles and greens among bowls, ladle the pork and pickle soup over and finish with white pepper and scallion.",
+  "豬肉切細絲，拌入一半醬油和太白粉；榨菜洗過切絲。|起油鍋炒肉絲至變色，加入榨菜絲再拌炒1分鐘。|倒入雞高湯和剩下的醬油煮滾。|另起一鍋把麵條煮熟，最後1分鐘放入青江菜，一起撈起瀝乾。|麵和青菜分到碗中，舀入榨菜肉絲湯，撒上白胡椒和蔥花。",
+  "榨菜肉絲麵");
+W("Taiwanese Basil Eggplant","塔香茄子","Taiwanese","healthy rice",1,3,170,
+  "v:eggplant=2 whole;v:basil=1 handful;v:garlic=4 cloves;v:chili pepper=1 whole;s:soy paste=2 tbsp;s:soy sauce=1 tbsp;s:sugar=1 tsp;s:rice wine=1 tbsp;s:oil=3 tbsp",
+  "5=Cut the eggplant into 2-in pieces, mince the garlic, slice the chili and pick the basil leaves.|6=Pan-fry the eggplant in the oil, skin side down first, until soft and the purple skin stays bright; set aside.|1=Fry the garlic and chili in the remaining oil until fragrant.|3=Return the eggplant, add the soy paste, soy sauce, sugar, rice wine and 2 tablespoons of water and toss until glossy.|1=Turn off the heat, toss in the basil until just wilted and serve.",
+  "茄子切約5公分段，蒜切末，辣椒切片，九層塔摘葉。|茄子下油鍋，先皮面朝下煎，煎到軟化且保持紫色。盛起備用。|用鍋中餘油爆香蒜末和辣椒。|茄子回鍋，加入醬油膏、醬油、糖、米酒和2大匙水，拌炒至醬汁收亮。|關火拌入九層塔，略為軟化即可上桌。",
+  "塔香茄子");
+W("Fish Ball Soup","魚丸湯","Taiwanese","soup kids healthy seafood",1,4,180,
+  "p:fish balls=1 lb;v:daikon=1/2 lb;v:celery=1 stalks;v:scallion=1 stalks;s:chicken broth=6 cups;s:salt=1/2 tsp;s:white pepper=1/4 tsp;s:sesame oil=1 tsp",
+  "5=Peel the daikon and cut into bite-size chunks; dice the celery and slice the scallion.|15=Simmer the daikon in the chicken broth until translucent and tender.|5=Add the fish balls and cook until they puff up and float.|2=Season with salt and white pepper, then serve topped with celery, scallion and a few drops of sesame oil.",
+  "白蘿蔔去皮切塊，芹菜切末，青蔥切蔥花。|白蘿蔔放入雞高湯中煮到透明軟嫩。|放入魚丸煮到膨脹浮起。|加鹽和白胡椒調味，撒上芹菜末、蔥花，滴幾滴香油上桌。",
+  "魚丸湯");
+W("Penghu Brown Sugar Cake","澎湖黑糖糕","Taiwanese","dessert snack festive",2,9,220,
+  "s:brown sugar=1 cup;o:flour=1 1/2 cups;s:tapioca starch=1/2 cup;s:baking powder=2 tsp;s:oil=2 tbsp;s:sesame seeds=1 tbsp",
+  "15=Dissolve the dark brown sugar in 1 cup of hot water and let it cool to lukewarm.|30=Whisk the flour and tapioca starch into the syrup until smooth, then let the batter rest.|5=Stir in the baking powder and oil and pour into an 8-in pan lined with parchment.|30=Steam over high heat until springy and a skewer comes out clean.|20=Sprinkle with toasted sesame seeds, cool completely, then cut into squares.",
+  "黑糖用1杯熱水溶化，放涼至微溫。|把麵粉和樹薯粉拌入黑糖水中攪拌至無顆粒，靜置讓麵糊休息。|拌入泡打粉和油，倒入鋪好烘焙紙的8吋烤模。|大火蒸到有彈性、竹籤插入不沾黏。|撒上烤過的白芝麻，完全放涼後切塊。",
+  "黑糖糕");
+W("Lamb and Carrot Dumplings","羊肉胡蘿蔔水餃","Northern Chinese","dumpling festive comfort",2,5,450,
+  "p:lamb=1 lb;v:carrot=2 whole;v:ginger=1 in;v:scallion=3 stalks;s:sichuan peppercorn=1 tsp;s:soy sauce=2 tbsp;s:sesame oil=1 tbsp;s:oil=2 tbsp;s:salt=1 tsp;s:white pepper=1/4 tsp;o:dumpling wrappers=50 sheets",
+  "10=Steep the Sichuan peppercorns in 1/2 cup hot water and let cool, then strain.|8=Grate the carrots, toss with a pinch of salt, let sit a few minutes and squeeze out the liquid; mince the ginger and scallions.|10=Mince the lamb finely and mix with soy sauce, ginger, salt and white pepper, beating in the peppercorn water a spoonful at a time until the filling is sticky.|3=Fold in the carrot, scallion, sesame oil and oil.|40=Place a spoonful of filling in each wrapper, fold and pinch the edges tightly closed.|10=Boil the dumplings in batches, adding a cup of cold water each time it boils, three times, until they float and puff.",
+  "花椒用1/2杯熱水浸泡放涼後濾出花椒水。|紅蘿蔔刨絲，撒少許鹽靜置幾分鐘後擠乾；薑和蔥切末。|羊肉剁細，加入醬油、薑末、鹽和白胡椒，分次少量加入花椒水，朝同一方向攪打到有黏性。|拌入紅蘿蔔絲、蔥末、香油和食用油。|每張水餃皮放一匙餡，對折捏緊收口。|水滾後分批下水餃，每次滾起就加一杯冷水，重複三次，煮到水餃浮起膨脹。",
+  "羊肉水餃");
+W("Hong Kong Borscht","港式羅宋湯","Hong Kong","soup comfort onepot mealprep",1,6,330,
+  "p:beef brisket=1 lb;v:potato=2 whole;v:carrot=2 whole;v:onion=1 whole;v:celery=2 stalks;v:cabbage=1/2 heads;v:tomato=4 whole;s:tomato paste=3 tbsp;s:ketchup=2 tbsp;s:butter=1 tbsp;s:sugar=1 tbsp;s:salt=1 1/2 tsp;s:black pepper=1/2 tsp",
+  "5=Cut the brisket into chunks and blanch in boiling water, then rinse.|8=Melt the butter and cook the diced onion until soft, then stir in the tomato paste and fry until it darkens.|60=Add the beef and 10 cups of water and simmer covered until the beef is tender.|30=Add the potatoes, carrots, celery, cabbage and tomato wedges and simmer until the vegetables are soft and the soup is red and thick.|5=Season with ketchup, sugar, salt and plenty of black pepper.",
+  "牛腩切塊，放入滾水汆燙後洗淨。|奶油融化後炒軟洋蔥丁，加入番茄糊炒到顏色變深。|放入牛腩和10杯水，加蓋小火燉到牛肉軟嫩。|加入馬鈴薯、紅蘿蔔、西洋芹、高麗菜和番茄塊，燉到蔬菜軟爛、湯色紅濃。|用番茄醬、糖、鹽和大量黑胡椒調味。",
+  "羅宋湯");
+W("Bok Choy with Shiitake Mushrooms","香菇菜心","Shanghainese","healthy",1,4,110,
+  "v:bok choy=1 lb;v:shiitake=8 whole;v:garlic=2 cloves;s:oyster sauce=1 tbsp;s:soy sauce=1 tsp;s:sugar=1/2 tsp;s:cornstarch=1 tsp;s:sesame oil=1 tsp;s:oil=2 tbsp;s:salt=1/2 tsp",
+  "5=Halve the baby bok choy, rinse well, and remove the stems from the shiitake.|3=Blanch the bok choy in salted water with a few drops of oil for 1 minute, drain and arrange around a plate.|4=Fry the garlic in the oil, then sear the shiitake caps until browned on both sides.|3=Add the oyster sauce, soy sauce, sugar and 1/2 cup water and simmer for 2 minutes.|1=Thicken with the cornstarch mixed with a little water, add the sesame oil and spoon the mushrooms and sauce into the centre of the plate.",
+  "青江菜對半切洗淨，香菇去蒂。|青江菜放入加鹽和幾滴油的滾水中燙1分鐘，瀝乾後圍盤擺放。|用油爆香蒜末，放入香菇煎到兩面上色。|加入蠔油、醬油、糖和1/2杯水煮2分鐘。|用太白粉水勾芡，淋上香油，把香菇和醬汁盛在盤子中央。",
+  "香菇菜心");
+W("Tiger Skin Peppers","虎皮青椒","Hunan","spicy",1,3,90,
+  "v:green chili peppers=10 whole;v:garlic=4 cloves;s:soy sauce=1 tbsp;s:black vinegar=1 tbsp;s:sugar=1 tsp;s:salt=1 pinch;s:oil=2 tbsp",
+  "5=Wash and dry the peppers, cut off the stems, shake out the seeds and press each one flat; mince the garlic and mix the soy sauce, vinegar, sugar and salt.|8=Pan-fry the peppers in the oil over medium heat, pressing with a spatula, until blistered and charred in spots on both sides.|1=Push the peppers aside and fry the garlic until fragrant.|2=Pour in the sauce and toss until the peppers absorb it, then serve.",
+  "青辣椒洗淨擦乾，切掉蒂頭甩出籽，壓扁；蒜切末，醬油、黑醋、糖和鹽調成醬汁。|中火用油煎青辣椒，用鍋鏟邊壓邊煎，煎到兩面起皺出現虎皮焦斑。|辣椒推到一旁，爆香蒜末。|倒入醬汁翻炒到辣椒吸收醬汁即可。",
+  "虎皮青椒");
+W("Dai Pineapple Rice","傣味菠蘿飯","Yunnan","rice kids festive",2,4,340,
+  "v:pineapple=1 whole;o:glutinous rice=1 1/2 cups;s:sugar=2 tbsp;s:raisins=2 tbsp",
+  "240=Soak the glutinous rice in water for at least 4 hours, then drain.|10=Halve the pineapple lengthwise, hollow out the flesh to make two bowls and dice about 1 cup of the flesh.|25=Steam the drained rice on a cloth until tender.|5=Mix the hot rice with the diced pineapple, sugar and raisins and pack it into the pineapple shells.|20=Steam the filled pineapples until the rice is fragrant with pineapple juice, then serve.",
+  "糯米泡水至少4小時後瀝乾。|鳳梨縱向剖半，挖出果肉做成兩個鳳梨碗，果肉切丁約1杯。|糯米鋪在蒸籠布上蒸熟。|熱糯米拌入鳳梨丁、糖和葡萄乾，填入鳳梨殼中。|再蒸到糯米吸收鳳梨香氣即可上桌。",
+  "菠蘿飯");
+W("Hakka Salt-Baked Chicken","客家鹽焗雞","Hakka","protein festive",2,5,380,
+  "p:whole chicken=3 lb;s:sand ginger powder=2 tbsp;s:salt=1 tbsp;s:rice wine=2 tbsp;v:ginger=1 in;v:scallion=3 stalks;s:oil=3 tbsp",
+  "60=Pat the chicken dry, rub it inside and out with the rice wine, salt and half the sand ginger powder and marinate.|5=Stuff the cavity with sliced ginger and scallions and wrap the chicken snugly in parchment paper.|45=Steam over high heat until the juices run clear at the thigh.|10=Rest the chicken, then unwrap and chop into pieces, saving the juices.|3=Heat the oil, pour it over the remaining sand ginger powder with a pinch of salt and a spoonful of chicken juices to make a dipping sauce.",
+  "雞擦乾，內外抹上米酒、鹽和一半沙薑粉醃漬。|雞腹塞入薑片和青蔥，用烘焙紙把整隻雞緊緊包好。|大火蒸到雞腿處流出的汁是清澈的。|雞稍微靜置後拆開切塊，雞汁留下。|油燒熱，淋在剩下的沙薑粉上，加一撮鹽和一匙雞汁調成沾醬。",
+  "鹽焗雞");
+W("Sukiyaki","壽喜燒","Japanese","comfort onepot festive",2,4,560,
+  "p:sliced beef=1 lb;v:napa cabbage=1/2 heads;o:tofu=1 block;v:shiitake=6 whole;v:enoki=1 pack;v:crown daisy=1 bunch;v:scallion=4 stalks;o:konjac=1 pack;s:soy sauce=1/2 cup;s:mirin=1/2 cup;s:sake=1/4 cup;s:sugar=3 tbsp;p:eggs=4 whole;s:oil=1 tbsp",
+  "3=Simmer the soy sauce, mirin, sake, sugar and 1/2 cup water briefly to make the warishita sauce.|15=Cut the cabbage, tofu, scallions and konjac into pieces, score the shiitake caps and trim the enoki and crown daisy.|3=Heat the oil in a shallow pot and sear a few slices of beef with a sprinkle of sugar until just browned.|10=Pour in some of the sauce, arrange the vegetables, tofu and konjac in sections and simmer until tender.|2=Add the remaining beef a few slices at a time and cook just until pink disappears.|1=Dip each bite in a beaten raw egg (use pasteurised eggs if preferred) and add more sauce as the pot reduces.",
+  "醬油、味醂、清酒、糖和1/2杯水略煮成壽喜燒醬汁。|白菜、豆腐、青蔥和蒟蒻切塊，香菇刻花，金針菇和茼蒿整理好。|淺鍋燒熱油，放入幾片牛肉撒點糖煎到剛上色。|倒入部分醬汁，蔬菜、豆腐和蒟蒻分區排好，煮到軟。|剩下的牛肉分次放入，煮到不見粉紅即可。|每口沾打散的生蛋（可用殺菌蛋）享用，鍋中醬汁收乾時再加。",
+  "sukiyaki");
+W("Bak Kut Teh","肉骨茶","Malaysian","soup comfort protein onepot",1,5,520,
+  "p:pork ribs=2 lb;s:bak kut teh spice pack=1 pack;v:garlic=2 heads;s:soy sauce=2 tbsp;s:dark soy sauce=1 tbsp;v:shiitake=6 whole;o:tofu puffs=8 pieces;s:salt=1/2 tsp;o:youtiao=2 whole",
+  "5=Blanch the pork ribs in boiling water and rinse.|15=Simmer the spice pack and the two whole garlic heads in 10 cups of water to build the herbal broth.|60=Add the ribs, soy sauce and dark soy sauce and simmer covered until the meat is tender.|20=Add the shiitake and tofu puffs and simmer until they soak up the broth.|2=Season with salt and serve with sliced youtiao for dipping and steamed rice.",
+  "排骨放入滾水汆燙後洗淨。|肉骨茶藥材包和兩整顆蒜頭放入10杯水中熬煮成藥膳湯底。|加入排骨、醬油和老抽，加蓋小火燉到肉軟。|放入香菇和豆腐泡，煮到吸飽湯汁。|加鹽調味，搭配切段油條沾湯和白飯享用。",
+  "肉骨茶");
+W("Gajar Halwa (Carrot Pudding)","印度胡蘿蔔甜糕","Indian","dessert festive",1,6,300,
+  "v:carrot=2 lb;o:milk=4 cups;s:sugar=1/2 cup;s:ghee=3 tbsp;s:cardamom=1/2 tsp;s:cashews=1/4 cup;s:raisins=2 tbsp",
+  "15=Peel and finely grate the carrots.|40=Cook the carrots in the milk in a heavy pot, stirring often, until the milk is almost completely absorbed.|10=Add the sugar and keep cooking and stirring until the mixture is thick and fairly dry.|3=In a small pan, fry the cashews and raisins in the ghee until golden.|5=Stir the ghee, nuts, raisins and cardamom into the carrots and cook a few minutes more until glossy; serve warm.",
+  "紅蘿蔔去皮刨細絲。|紅蘿蔔絲和牛奶放入厚底鍋中，經常攪拌，煮到牛奶幾乎完全收乾。|加入糖，繼續邊煮邊攪拌到濃稠偏乾。|另用小鍋以印度酥油把腰果和葡萄乾炒到金黃。|把酥油、腰果、葡萄乾和小豆蔻粉拌入紅蘿蔔中，再炒幾分鐘到有光澤，溫熱享用。",
+  "gajar halwa");
+W("Gingerbread Cookies","薑餅人餅乾","American","dessert kids festive snack",2,24,130,
+  "o:flour=3 cups;s:ground ginger=1 tbsp;s:cinnamon=1 tbsp;s:ground cloves=1/2 tsp;s:baking soda=1 tsp;s:salt=1/2 tsp;o:butter=3/4 cup;s:brown sugar=3/4 cup;s:molasses=1/2 cup;p:eggs=1 whole;s:vanilla=1 tsp",
+  "3=Whisk the flour, ginger, cinnamon, cloves, baking soda and salt together.|4=Beat the softened butter and brown sugar until fluffy.|2=Beat in the egg, molasses and vanilla.|120=Mix in the dry ingredients, divide the dough into two discs, wrap and chill until firm.|15=Preheat the oven to 350°F, roll the dough 1/4 in thick on a floured surface and cut out shapes.|9=Bake each tray until the edges are just set.|15=Cool on a rack, then decorate with icing if you like.",
+  "麵粉、薑粉、肉桂粉、丁香粉、小蘇打和鹽混合均勻。|軟化奶油和黑糖打發至蓬鬆。|加入蛋、糖蜜和香草精打勻。|拌入乾粉，麵團分成兩個圓餅，包好冷藏至變硬。|烤箱預熱至175°C，在撒粉的檯面上把麵團擀成0.6公分厚，壓出造型。|每盤烤到邊緣剛定型。|放在網架上冷卻，喜歡的話用糖霜裝飾。",
+  "gingerbread cookies");
+W("Potato Latkes","馬鈴薯煎餅","European","snack festive comfort",2,6,290,
+  "v:potato=2 lb;v:onion=1 whole;p:eggs=2 whole;o:flour=1/4 cup;s:salt=1 tsp;s:black pepper=1/2 tsp;s:oil=1 cup;o:sour cream=1/2 cup;v:applesauce=1 cup",
+  "10=Peel and coarsely grate the potatoes and onion.|5=Squeeze the mixture very dry in a towel over a bowl, let the liquid settle and pour it off, keeping the starch at the bottom.|3=Mix the potatoes with the eggs, flour, saved starch, salt and pepper.|20=Fry flattened spoonfuls in hot oil in batches for 3-4 minutes per side until deep golden and crisp.|3=Drain on paper towels, sprinkle with salt and keep warm in a low oven.|1=Serve hot with sour cream and applesauce.",
+  "馬鈴薯和洋蔥去皮粗刨絲。|用布巾在碗上方把薯絲擠得非常乾，讓汁液沉澱後倒掉上層水，保留底部澱粉。|薯絲拌入蛋、麵粉、保留的澱粉、鹽和胡椒。|熱油中舀入一匙壓扁，分批每面煎3到4分鐘，煎到金黃酥脆。|放在廚房紙巾上瀝油，撒鹽，放入低溫烤箱保溫。|趁熱搭配酸奶油和蘋果泥享用。",
+  "latkes");
+W("Spinach and Feta Egg Muffins","菠菜菲達起司蛋杯","American","breakfast healthy kids mealprep protein",1,6,140,
+  "p:eggs=10 whole;o:milk=1/4 cup;v:spinach=2 cups;v:bell pepper=1 whole;o:feta=1/2 cup;v:scallion=2 stalks;s:salt=1/2 tsp;s:black pepper=1/4 tsp;s:oil=1 tsp",
+  "5=Preheat the oven to 350°F and grease a 12-cup muffin tin with the oil.|8=Chop the spinach, dice the bell pepper and slice the scallions.|3=Whisk the eggs with the milk, salt and pepper.|4=Divide the vegetables and crumbled feta among the cups and pour the egg mixture over them.|20=Bake until puffed and set in the centre.|5=Cool slightly before removing; refrigerate extras for up to 4 days.",
+  "烤箱預熱至175°C，12連馬芬模刷上油。|菠菜切碎，甜椒切丁，青蔥切蔥花。|蛋加入牛奶、鹽和胡椒打勻。|蔬菜和捏碎的菲達起司分裝入模，倒入蛋液。|烤到膨起、中心凝固。|稍微放涼再脫模；多的可冷藏保存4天。",
+  "egg muffins");
