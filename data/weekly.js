@@ -616,3 +616,105 @@ W("Spinach and Feta Egg Muffins","菠菜菲達起司蛋杯","American","breakfas
   "5=Preheat the oven to 350°F and grease a 12-cup muffin tin with the oil.|8=Chop the spinach, dice the bell pepper and slice the scallions.|3=Whisk the eggs with the milk, salt and pepper.|4=Divide the vegetables and crumbled feta among the cups and pour the egg mixture over them.|20=Bake until puffed and set in the centre.|5=Cool slightly before removing; refrigerate extras for up to 4 days.",
   "烤箱預熱至175°C，12連馬芬模刷上油。|菠菜切碎，甜椒切丁，青蔥切蔥花。|蛋加入牛奶、鹽和胡椒打勻。|蔬菜和捏碎的菲達起司分裝入模，倒入蛋液。|烤到膨起、中心凝固。|稍微放涼再脫模；多的可冷藏保存4天。",
   "egg muffins");
+// Week of 2026-12-07
+ZING({"pickled napa cabbage":"酸白菜","fermented glutinous rice":"酒釀","chu hou sauce":"柱侯醬","satay sauce":"沙嗲醬","galangal":"南薑","kaffir lime leaves":"檸檬葉（泰國青檸葉）","powdered sugar":"糖粉","kale":"羽衣甘藍"});
+W("Pineapple Shrimp Balls","鳳梨蝦球","Taiwanese","seafood kids festive",2,4,430,
+  "p:shrimp=1 lb;v:pineapple=1 1/2 cups;p:eggs=1 whole;s:cornstarch=1/2 cup;s:salt=1/2 tsp;s:white pepper=1/4 tsp;s:mayonnaise=1/2 cup;o:condensed milk=1 tbsp;v:lemon=1/2 whole;s:oil=2 cups",
+  "10=Peel and devein the shrimp, pat them very dry and toss with the salt, white pepper and the egg white.|5=Cut the pineapple into bite-size chunks and stir the mayonnaise with the condensed milk and a squeeze of lemon juice until smooth.|3=Coat the shrimp evenly in cornstarch and shake off the excess.|8=Deep-fry the shrimp in batches in oil at 350°F for about 2 minutes until golden and curled, then drain well.|2=Toss the hot shrimp and pineapple with the mayonnaise sauce and serve immediately.",
+  "蝦子去殼去腸泥，徹底擦乾，加入鹽、白胡椒和蛋白抓勻。|鳳梨切成一口大小，美乃滋加煉乳和少許檸檬汁攪拌到滑順。|蝦仁均勻沾裹太白粉，拍掉多餘的粉。|油溫約175°C，蝦仁分批炸約2分鐘到金黃捲曲，撈起瀝乾油。|趁熱把蝦球和鳳梨與美乃滋醬拌勻，立即上桌。",
+  "鳳梨蝦球");
+W("Pickled Napa Cabbage and Pork Belly Hot Pot","酸菜白肉鍋","Taiwanese","soup comfort onepot festive",1,4,640,
+  "p:pork belly=1 lb;v:pickled napa cabbage=1 lb;o:mung bean vermicelli=1 pack;o:tofu=1 block;v:napa cabbage=1/4 heads;v:enoki=1 pack;v:ginger=1 in;v:scallion=2 stalks;o:chicken broth=6 cups;s:oil=1 tbsp;s:fermented bean curd=2 pieces;s:soy sauce=2 tbsp;v:garlic=3 cloves",
+  "5=Rinse the pickled napa cabbage, squeeze it lightly and slice it thinly; have the pork belly thinly sliced.|10=Soak the vermicelli in warm water until soft and cut the tofu, napa cabbage and enoki into pieces.|5=Fry the ginger and scallion in the oil, then add the pickled cabbage and stir-fry until fragrant.|25=Add the broth and 2 cups of water, bring to a boil and simmer so the sourness flavours the broth.|10=Add the napa cabbage, tofu and enoki and simmer until soft, then lay in the pork slices and vermicelli and cook until the pork turns opaque.|3=Mash the fermented bean curd with the soy sauce and minced garlic into a dipping sauce and serve the pot at the table.",
+  "酸白菜洗過稍微擠乾，切細絲；五花肉切成薄片。|冬粉用溫水泡軟，豆腐、大白菜和金針菇切塊。|用油爆香薑片和蔥段，加入酸白菜炒出香氣。|加入高湯和2杯水煮滾，小火熬煮讓酸香融入湯中。|放入大白菜、豆腐和金針菇煮軟，再鋪上五花肉片和冬粉，煮到肉片變白。|豆腐乳壓碎加醬油和蒜末調成沾醬，整鍋上桌享用。",
+  "酸菜白肉鍋");
+W("Taiwanese Chicken Rolls (Ji Juan)","雞捲","Taiwanese","street snack festive",2,6,330,
+  "p:ground pork=1 lb;v:onion=1 whole;v:carrot=1/2 whole;v:water chestnut=6 whole;o:tofu skin=3 sheets;p:eggs=1 whole;s:soy sauce=1 tbsp;s:sugar=1 tsp;s:five-spice=1/2 tsp;s:white pepper=1/2 tsp;s:salt=1/2 tsp;s:sesame oil=1 tsp;s:sweet potato starch=3 tbsp;o:flour=2 tbsp;s:oil=2 cups;s:chili sauce=3 tbsp",
+  "10=Finely dice the onion, carrot and water chestnuts.|5=Mix the pork with the vegetables, egg, soy sauce, sugar, five-spice, white pepper, salt, sesame oil and sweet potato starch, stirring in one direction until sticky.|15=Cut the tofu skin into large rectangles, spread a log of filling along one edge, roll up tightly and seal the end with a paste of flour and water.|15=Steam the rolls for 15 minutes to set the filling.|10=Let them cool slightly, then deep-fry at 340°F for 5-6 minutes until golden and crisp.|3=Slice diagonally and serve with sweet chili sauce.",
+  "洋蔥、紅蘿蔔和荸薺切細丁。|絞肉加入蔬菜丁、蛋、醬油、糖、五香粉、白胡椒、鹽、香油和地瓜粉，朝同一方向攪拌到有黏性。|腐皮切成大長方形，一側鋪上長條肉餡，捲緊後用麵粉水封口。|雞捲蒸15分鐘讓內餡定型。|稍微放涼後，以約170°C油溫炸5到6分鐘至金黃酥脆。|斜切成段，搭配甜辣醬享用。",
+  "雞捲");
+W("Sweet Fermented Rice Tangyuan Soup","酒釀蛋花湯圓","Taiwanese","dessert festive",1,4,280,
+  "o:glutinous rice balls=2 cups;o:fermented glutinous rice=1 cup;p:eggs=2 whole;s:rock sugar=3 tbsp;v:ginger=1 in;s:goji berries=1 tbsp",
+  "10=Bring 5 cups of water to a boil with the sliced ginger and rock sugar and simmer until the sugar dissolves.|6=Add the tangyuan and cook until they float, then 1 minute more.|2=Stir in the fermented rice and goji berries and bring back to a gentle simmer.|1=Lower the heat, drizzle in the beaten eggs in a thin stream while stirring gently to form ribbons, and serve hot.",
+  "5杯水加薑片和冰糖煮滾，小火煮到糖溶化。|放入湯圓煮到浮起，再多煮1分鐘。|加入酒釀和枸杞，再煮到微滾。|轉小火，蛋液細細倒入並輕輕攪拌成蛋花，趁熱享用。",
+  "酒釀湯圓");
+W("Taiwanese Black Pepper Shrimp","胡椒蝦","Taiwanese","seafood protein",1,4,210,
+  "p:shrimp=1 lb;s:butter=2 tbsp;s:oil=1 tbsp;v:garlic=6 cloves;s:black pepper=1 tbsp;s:rice wine=2 tbsp;s:salt=1/2 tsp;s:sugar=1/2 tsp;v:scallion=2 stalks",
+  "5=Trim the legs from the shell-on shrimp, cut along the back of the shells to devein, and pat dry.|2=Heat the oil and butter and fry the sliced garlic until fragrant.|4=Add the shrimp and fry over high heat until the shells turn red and crisp at the edges.|3=Add the coarsely ground black pepper, salt, sugar and rice wine and toss until the liquid evaporates and the shrimp are coated.|1=Toss in the chopped scallions and serve.",
+  "帶殼蝦剪掉蝦腳，從背部剪開殼挑出腸泥，擦乾。|油和奶油燒熱，爆香蒜片。|放入蝦子大火煎炒到殼變紅、邊緣酥脆。|加入粗黑胡椒、鹽、糖和米酒，翻炒到湯汁收乾、蝦子均勻裹上胡椒。|撒入蔥花拌勻即可上桌。",
+  "胡椒蝦");
+W("Taiwanese Garlic Sauce Sliced Pork","蒜泥白肉","Taiwanese","protein",1,4,600,
+  "p:pork belly=1 lb;v:ginger=1 in;v:scallion=2 stalks;s:rice wine=1 tbsp;v:garlic=6 cloves;s:soy paste=3 tbsp;s:sugar=1 tsp;s:sesame oil=1 tsp;v:cucumber=1 whole",
+  "3=Bring a pot of water to a boil with the sliced ginger, scallions and rice wine.|25=Add the whole piece of pork belly and simmer covered over low heat until a chopstick pierces it cleanly.|20=Turn off the heat and let the pork steep in the hot water so it stays juicy.|5=Mince the garlic and mix it with the soy paste, sugar, sesame oil and 1 tbsp of the cooking liquid.|5=Shred the cucumber onto a plate, slice the pork thinly, fan it over the cucumber and spoon the garlic sauce on top.",
+  "一鍋水加入薑片、青蔥和米酒煮滾。|放入整塊五花肉，加蓋小火煮到筷子可輕鬆穿透。|關火，讓豬肉在熱水中燜著保持多汁。|蒜頭切末，加入醬油膏、糖、香油和1大匙煮肉湯拌勻。|小黃瓜切絲鋪盤，豬肉切薄片排在上面，淋上蒜泥醬。",
+  "蒜泥白肉");
+W("Taiwanese Home-Style Braised Tofu","家常紅燒豆腐","Taiwanese","comfort",1,4,260,
+  "o:tofu=2 blocks;v:shiitake=6 whole;v:carrot=1/2 whole;v:snow peas=1 handful;v:ginger=1 in;v:scallion=2 stalks;s:soy sauce=2 tbsp;s:dark soy sauce=1 tsp;s:sugar=1 tsp;s:cornstarch=1 tsp;s:sesame oil=1 tsp;s:oil=3 tbsp",
+  "20=Soak the dried shiitake in warm water, keeping the soaking water, and slice them; slice the carrot, cut the firm tofu into thick squares and pat dry.|8=Pan-fry the tofu in the oil until golden on both sides, then remove.|3=Fry the ginger, scallion whites, shiitake and carrot until fragrant.|8=Return the tofu, add both soy sauces, the sugar and 1 cup of the mushroom water, and simmer covered until the tofu absorbs the sauce.|2=Add the snow peas for a minute, thicken with the cornstarch mixed with water, and finish with sesame oil and scallion greens.",
+  "乾香菇用溫水泡軟後切片，泡香菇水留著；紅蘿蔔切片，板豆腐切厚塊後擦乾。|豆腐用油煎到兩面金黃後取出。|爆香薑片、蔥白、香菇和紅蘿蔔。|豆腐回鍋，加入醬油、老抽、糖和1杯香菇水，加蓋燜煮到豆腐入味。|放入荷蘭豆煮1分鐘，用太白粉水勾芡，淋上香油、撒上蔥綠即可。",
+  "紅燒豆腐");
+W("Da Lu Noodles (Thick Gravy Noodle Soup)","大滷麵","Taiwanese","noodle soup comfort",2,4,560,
+  "o:wheat noodles=1 lb;p:pork tenderloin=8 oz;v:wood ear=1 handful;s:dried lily flowers=1 handful;v:shiitake=4 whole;v:carrot=1/2 whole;v:napa cabbage=1/4 heads;p:eggs=2 whole;o:chicken broth=6 cups;s:soy sauce=2 tbsp;s:salt=1/2 tsp;s:cornstarch=4 tbsp;s:oil=1 tbsp;s:black vinegar=1 tbsp;s:white pepper=1/2 tsp;s:sesame oil=1 tsp;v:cilantro=1 handful",
+  "20=Soak the shiitake and lily flowers; shred the pork and coat it with 1 tsp each of soy sauce and cornstarch; cut the carrot, wood ear, cabbage and shiitake into thin strips and knot the lily flowers.|5=Stir-fry the pork in the oil until it changes colour, then remove.|15=Bring the broth to a boil, add the shiitake, wood ear, lily flowers, carrot and cabbage and simmer until tender, then return the pork and season with soy sauce and salt.|3=Thicken with the remaining cornstarch mixed with water into a thick gravy, then drizzle in the beaten eggs to form ribbons.|8=Boil the noodles until just tender and drain into bowls.|2=Ladle the thick soup over the noodles and finish with black vinegar, white pepper, sesame oil and cilantro.",
+  "香菇和金針泡軟；豬肉切絲，用醬油和太白粉各1小匙抓醃；紅蘿蔔、木耳、白菜和香菇切細絲，金針打結。|用油把肉絲炒到變色後取出。|高湯煮滾，放入香菇、木耳、金針、紅蘿蔔和白菜煮軟，肉絲回鍋，用醬油和鹽調味。|用剩下的太白粉加水勾成濃稠的羹，再淋入蛋液形成蛋花。|麵條煮到剛熟，瀝乾放入碗中。|把濃羹舀在麵上，加黑醋、白胡椒、香油和香菜。",
+  "大滷麵");
+W("Chongqing Xiaomian","重慶小麵","Sichuan","noodle spicy",1,2,600,
+  "o:wheat noodles=8 oz;v:bok choy=4 heads;s:chili oil=2 tbsp;s:sichuan peppercorn=1/2 tsp;s:soy sauce=2 tbsp;s:black vinegar=1 tsp;s:sugar=1/2 tsp;v:garlic=3 cloves;v:ginger=1/2 in;s:preserved vegetable=2 tbsp;s:peanuts=2 tbsp;v:scallion=2 stalks",
+  "5=Mince the garlic, grate the ginger into 2 tbsp water, chop the preserved vegetable, crush the toasted peanuts, slice the scallions and grind the Sichuan peppercorns.|2=Divide the chili oil, soy sauce, vinegar, sugar, Sichuan pepper, garlic and ginger water between two bowls.|6=Boil the noodles until just tender, blanching the baby bok choy in the same pot for the last minute.|2=Add a ladle of hot noodle water to each bowl, add the noodles and greens, top with preserved vegetable, peanuts and scallions and toss well.",
+  "蒜切末，薑磨泥加2大匙水成薑水，榨菜切碎，炒香的花生壓碎，蔥切蔥花，花椒磨成粉。|把紅油、醬油、醋、糖、花椒粉、蒜末和薑水分裝到兩個碗中。|麵條煮到剛熟，最後1分鐘把青江菜放入同鍋燙熟。|每碗加一勺熱麵湯，放入麵條和青菜，鋪上榨菜、花生和蔥花，拌勻享用。",
+  "重慶小麵");
+W("Cantonese Beef Brisket with Daikon","柱侯蘿蔔燜牛腩","Cantonese","comfort protein onepot",2,5,550,
+  "p:beef brisket=2 lb;v:daikon=1 whole;v:ginger=1 in;v:garlic=5 cloves;v:shallot=3 whole;s:star anise=2 whole;s:cinnamon stick=1 whole;s:chu hou sauce=3 tbsp;s:oyster sauce=2 tbsp;s:soy sauce=1 tbsp;s:rock sugar=1 tbsp;s:shaoxing wine=2 tbsp;s:oil=2 tbsp;v:scallion=2 stalks",
+  "10=Cut the brisket into 2-in chunks, blanch in boiling water for 5 minutes and rinse.|5=Heat the oil and fry the ginger, garlic, shallots, star anise and cinnamon until fragrant, then fry the chu hou sauce briefly.|5=Add the beef, stir-fry to coat and splash the Shaoxing wine around the edge of the pot.|90=Add the oyster sauce, soy sauce, rock sugar and enough water to cover, and simmer covered until the beef is tender.|30=Add the daikon chunks and simmer uncovered until the daikon is translucent and the sauce has reduced.|2=Garnish with scallions and serve with rice or noodles.",
+  "牛腩切成5公分塊，放入滾水汆燙5分鐘後洗淨。|油燒熱，爆香薑、蒜、紅蔥頭、八角和肉桂，再下柱侯醬稍微炒香。|放入牛腩翻炒裹醬，沿鍋邊淋入紹興酒。|加入蠔油、醬油、冰糖和蓋過牛肉的水，加蓋小火燜到牛腩軟爛。|放入白蘿蔔塊，開蓋燜煮到蘿蔔透明、醬汁收濃。|撒上蔥花，搭配白飯或麵條享用。",
+  "蘿蔔牛腩");
+W("Shanghai Smoked Fish","上海燻魚","Shanghainese","seafood festive",2,6,290,
+  "p:fish fillet=2 lb;v:ginger=1 in;v:scallion=3 stalks;s:shaoxing wine=3 tbsp;s:soy sauce=4 tbsp;s:dark soy sauce=1 tbsp;s:rock sugar=4 tbsp;s:black vinegar=1 tbsp;s:five-spice=1/2 tsp;s:star anise=2 whole;s:cinnamon stick=1 whole;s:oil=3 cups",
+  "5=Cut the fish (traditionally grass carp) across into 1/2-in thick slices.|60=Marinate the fish with the sliced ginger, scallions, Shaoxing wine and 2 tbsp soy sauce.|10=Simmer the remaining soy sauce, dark soy sauce, rock sugar, star anise, cinnamon and five-spice with 1 cup water until slightly syrupy, then add the vinegar and keep warm.|20=Pat the fish dry and deep-fry in batches at 350°F for about 5 minutes until golden and firm, then refry briefly in hotter oil until crisp.|5=While still hot, soak each batch in the warm sauce for a minute, then lift out.|30=Let the fish cool and serve at room temperature as a festive cold dish.",
+  "魚（傳統用草魚）橫切成約1.2公分厚片。|魚片加入薑片、蔥段、紹興酒和2大匙醬油醃漬。|剩下的醬油、老抽、冰糖、八角、肉桂和五香粉加1杯水煮到微稠，加入黑醋保溫備用。|魚片擦乾，以約175°C油溫分批炸約5分鐘到金黃定型，再用較高油溫回炸至酥脆。|趁熱把每批魚片浸入溫熱醬汁中約1分鐘後撈出。|放涼後於室溫享用，是年節常見冷盤。",
+  "熏魚");
+W("Vinegar-Glazed Napa Cabbage","醋溜白菜","Northern Chinese","healthy",1,4,80,
+  "v:napa cabbage=1/2 heads;v:garlic=3 cloves;s:dried chili=3 whole;s:sichuan peppercorn=1/2 tsp;s:black vinegar=2 tbsp;s:soy sauce=1 tbsp;s:sugar=2 tsp;s:salt=1/2 tsp;s:cornstarch=1 tsp;s:oil=1 1/2 tbsp",
+  "5=Slice the cabbage stems diagonally into thin pieces and tear the leaves; mix the vinegar, soy sauce, sugar, salt, cornstarch and 2 tbsp water.|1=Fry the Sichuan peppercorns in the oil until fragrant and remove them, then add the dried chilies and garlic.|3=Over high heat, stir-fry the stems until the edges turn translucent.|1=Add the leaves and toss until just wilted.|1=Pour in the sauce and toss until glossy, then serve.",
+  "白菜梗斜切薄片，葉子用手撕開；黑醋、醬油、糖、鹽、太白粉和2大匙水調成醬汁。|花椒下油鍋爆香後撈出，再放入乾辣椒和蒜末。|大火下白菜梗翻炒到邊緣透明。|加入菜葉翻炒到剛軟。|倒入醬汁翻炒到發亮即可上桌。",
+  "醋溜白菜");
+W("Mao's Red-Braised Pork","毛氏紅燒肉","Hunan","comfort spicy rice",2,4,700,
+  "p:pork belly=1 1/2 lb;s:rock sugar=2 tbsp;s:shaoxing wine=3 tbsp;v:ginger=1 in;v:garlic=4 cloves;s:dried chili=6 whole;s:star anise=2 whole;s:cinnamon stick=1 whole;s:salt=1 tsp;s:oil=1 tbsp;v:scallion=2 stalks",
+  "10=Cut the pork belly into 1-in cubes, blanch for 3 minutes, rinse and drain.|8=Fry the pork in a dry wok until lightly golden and some fat renders, then remove and pour off the excess fat.|5=Melt the rock sugar in the oil over low heat until it turns into an amber caramel.|3=Return the pork and stir quickly to coat with caramel, then add the ginger, garlic, chilies, star anise, cinnamon and Shaoxing wine.|60=Add hot water just to cover and simmer covered over low heat until the pork is tender.|10=Uncover, season with salt and boil to reduce until the sauce is glossy and clings to the pork; garnish with scallions.",
+  "五花肉切成2.5公分方塊，汆燙3分鐘後洗淨瀝乾。|乾鍋煸炒五花肉到微金黃、逼出部分油脂，取出並倒掉多餘的油。|小火用油把冰糖炒成琥珀色焦糖。|五花肉回鍋快速翻炒裹上糖色，加入薑、蒜、乾辣椒、八角、肉桂和紹興酒。|加入剛好蓋過肉的熱水，加蓋小火燉到肉軟。|開蓋加鹽調味，大火收汁到醬汁發亮裹住肉塊，撒上蔥花。",
+  "毛氏紅燒肉");
+W("Hong Kong Satay Beef Noodles","沙嗲牛肉麵","Hong Kong","noodle breakfast",1,2,680,
+  "o:ramen noodles=2 pack;p:beef flank=6 oz;s:satay sauce=3 tbsp;s:soy sauce=1 tsp;s:cornstarch=1 tsp;s:baking soda=1 pinch;s:sugar=1/2 tsp;o:chicken broth=3 cups;s:oil=1 tbsp",
+  "15=Slice the beef thinly against the grain and marinate with the soy sauce, cornstarch, baking soda, 1 tbsp water and a little of the oil.|3=Stir-fry the beef over high heat in the remaining oil until just browned, then add the satay sauce, sugar and a splash of broth and toss.|4=Boil the instant noodles (without the seasoning packets) until just loosened, then drain.|3=Heat the broth, pour it over the noodles in bowls and top with the satay beef and sauce.",
+  "牛肉逆紋切薄片，用醬油、太白粉、小蘇打、1大匙水和少許油醃漬。|用剩下的油大火把牛肉炒到剛上色，加入沙嗲醬、糖和少許高湯拌炒均勻。|公仔麵（不用調味包）煮到剛散開，撈起瀝乾。|高湯加熱倒入裝麵的碗中，鋪上沙嗲牛肉和醬汁。",
+  "沙嗲牛肉麵");
+W("Omurice","蛋包飯","Japanese","kids rice comfort",2,2,720,
+  "o:rice=2 cups;p:chicken thigh=6 oz;v:onion=1/2 whole;v:peas=1/4 cup;s:ketchup=5 tbsp;p:eggs=4 whole;o:milk=2 tbsp;s:butter=2 tbsp;s:oil=1 tbsp;s:salt=1/2 tsp;s:black pepper=1/4 tsp",
+  "5=Dice the chicken and onion.|6=Fry the chicken and onion in the oil until cooked through, then add the peas.|4=Add the cooked rice, 3 tbsp ketchup, salt and pepper and stir-fry until evenly coloured; divide into two portions.|3=Beat 2 eggs with 1 tbsp milk, melt half the butter in a nonstick pan, pour in the eggs and stir quickly until just half-set.|2=Spoon one portion of rice onto half the omelette, fold it over and tip onto a plate seam-side down; repeat for the second.|1=Top each with a ribbon of ketchup and serve.",
+  "雞肉和洋蔥切丁。|用油把雞丁和洋蔥炒熟，加入青豆仁。|加入白飯、3大匙番茄醬、鹽和胡椒，翻炒到顏色均勻，分成兩份。|2顆蛋加1大匙牛奶打勻，不沾鍋融化一半奶油，倒入蛋液快速攪拌到半凝固。|把一份炒飯放在蛋皮的一半，對折後倒扣在盤上；第二份同樣做法。|擠上番茄醬即可上桌。",
+  "蛋包飯");
+W("Korean Seafood Scallion Pancake (Haemul Pajeon)","韓式海鮮煎餅","Korean","seafood street snack",1,3,410,
+  "o:flour=1 cup;o:rice flour=2 tbsp;p:eggs=1 whole;v:scallion=1 bunch;p:shrimp=4 oz;p:squid=4 oz;v:chili pepper=1 whole;s:salt=1/2 tsp;s:oil=4 tbsp;s:soy sauce=2 tbsp;s:vinegar=1 tbsp;s:sugar=1/2 tsp;s:chili flakes=1/2 tsp;s:sesame seeds=1 tsp",
+  "5=Cut the scallions to the length of your pan, chop the shrimp and squid and slice the chili.|3=Whisk the flour, rice flour and salt with 1 cup ice water into a thin batter.|2=Mix the soy sauce, vinegar, sugar, chili flakes and sesame seeds into a dipping sauce.|5=Heat half the oil, lay the scallions in the pan, pour the batter over, scatter the seafood and chili on top and drizzle with the beaten egg.|8=Fry over medium heat until the bottom is crisp, flip, add the remaining oil around the edges and fry until golden and cooked through; cut into pieces and serve with the sauce.",
+  "青蔥切成平底鍋長度，蝦仁和魷魚切小塊，辣椒切片。|麵粉、在來米粉和鹽加1杯冰水攪成稀麵糊。|醬油、醋、糖、辣椒粉和芝麻調成沾醬。|一半的油燒熱，鋪上青蔥，淋上麵糊，撒上海鮮和辣椒，再淋上蛋液。|中火煎到底部酥脆後翻面，沿鍋邊加入剩下的油，煎到金黃熟透；切塊搭配沾醬享用。",
+  "pajeon");
+W("Tom Kha Gai (Thai Coconut Chicken Soup)","泰式椰奶雞湯","Thai","soup comfort",1,4,360,
+  "p:chicken breast=1 lb;o:coconut milk=1 can;o:chicken broth=2 cups;v:lemongrass=2 stalks;v:galangal=2 in;v:kaffir lime leaves=6 pieces;v:mushrooms=6 oz;v:chili pepper=3 whole;s:fish sauce=3 tbsp;s:sugar=1 tsp;v:lime=2 whole;v:cilantro=1 handful",
+  "5=Cut the lemongrass into 2-in pieces and bruise them, slice the galangal, tear the lime leaves, slice the chicken thinly and halve the mushrooms.|8=Bring the broth and half the coconut milk to a gentle simmer with the lemongrass, galangal, lime leaves and smashed chilies and let them infuse.|8=Add the chicken and mushrooms and simmer gently until the chicken is cooked through.|2=Add the remaining coconut milk, the fish sauce and sugar and heat without letting it boil hard.|1=Off the heat, stir in the lime juice and garnish with cilantro.",
+  "香茅切5公分段拍扁，南薑切片，檸檬葉撕開，雞胸肉切薄片，菇類對半切。|高湯和一半椰奶加入香茅、南薑、檸檬葉和拍碎的辣椒，小火微滾煮出香氣。|放入雞肉和菇類，小火煮到雞肉熟透。|加入剩下的椰奶、魚露和糖，加熱但不要大滾。|關火後拌入檸檬汁，撒上香菜。",
+  "tom kha gai");
+W("Honey-Glazed Ham","蜂蜜烤火腿","American","festive protein",2,12,420,
+  "p:ham=8 lb;s:honey=1/2 cup;s:brown sugar=1/2 cup;s:butter=1/4 cup;s:mustard=2 tbsp;v:orange=1 whole;s:ground cloves=1/4 tsp;s:cinnamon=1/2 tsp",
+  "5=Preheat the oven to 325°F, set the fully cooked spiral-cut ham cut-side down in a roasting pan with 1/2 cup water and cover tightly with foil.|120=Bake about 12-15 minutes per pound until the centre reaches 120°F.|5=Simmer the honey, brown sugar, butter, mustard, orange juice, cloves and cinnamon until smooth and slightly thick.|30=Uncover, raise the oven to 400°F and brush the ham with glaze every 10 minutes until caramelised and 140°F inside.|15=Rest the ham, then slice and spoon the pan juices over.",
+  "烤箱預熱至160°C，已熟的螺旋切火腿切面朝下放入烤盤，加1/2杯水，用鋁箔紙密封蓋好。|每磅約烤12到15分鐘，烤到中心溫度達49°C。|蜂蜜、黑糖、奶油、芥末醬、柳橙汁、丁香粉和肉桂粉一起煮到滑順微稠。|掀開鋁箔，烤箱升溫至200°C，每10分鐘刷一次醬汁，烤到表面焦糖化、中心溫度達60°C。|火腿靜置後切片，淋上烤盤肉汁。",
+  "glazed ham");
+W("Cinnamon Rolls","肉桂捲","American","breakfast dessert kids festive",2,12,460,
+  "o:flour=4 cups;s:yeast=2 1/4 tsp;o:milk=1 cup;s:sugar=1/3 cup;s:butter=1 cup;p:eggs=2 whole;s:salt=1 tsp;s:brown sugar=3/4 cup;s:cinnamon=2 tbsp;o:cream cheese=4 oz;s:powdered sugar=1 cup;s:vanilla=1 tsp",
+  "10=Warm the milk to 110°F, stir in the yeast and sugar, then mix in the eggs, 1/3 cup melted butter, salt and flour to a soft dough.|8=Knead until smooth and elastic.|60=Cover and let rise in a warm place until doubled.|15=Roll out to a 16 x 12 in rectangle, spread with 1/2 cup soft butter, sprinkle with brown sugar and cinnamon, roll up tightly and cut into 12 slices; place in a greased pan.|40=Let rise again until puffy while the oven preheats to 350°F.|25=Bake until golden brown.|5=Beat the cream cheese, remaining butter, powdered sugar and vanilla into an icing and spread over the warm rolls.",
+  "牛奶加熱至約43°C，拌入酵母和糖，再加入蛋、1/3杯融化奶油、鹽和麵粉，揉成柔軟麵團。|揉到光滑有彈性。|蓋好放在溫暖處發酵到兩倍大。|擀成約40×30公分的長方形，抹上1/2杯軟化奶油，撒上黑糖和肉桂粉，緊緊捲起後切成12片，放入抹油的烤盤。|進行第二次發酵到膨鬆，同時烤箱預熱至175°C。|烤到表面金黃。|奶油乳酪、剩下的奶油、糖粉和香草精打成糖霜，抹在溫熱的肉桂捲上。",
+  "cinnamon roll");
+W("Tuscan White Bean and Kale Soup","托斯卡尼白豆羽衣甘藍湯","Italian","soup healthy onepot mealprep",1,6,240,
+  "o:white beans=2 cans;v:kale=1 bunch;v:onion=1 whole;v:carrot=2 whole;v:celery=2 stalks;v:garlic=4 cloves;s:crushed tomatoes=1 can;o:vegetable broth=6 cups;s:olive oil=2 tbsp;s:rosemary=1 tsp;s:thyme=1 tsp;s:chili flakes=1/4 tsp;s:salt=1 tsp;s:black pepper=1/2 tsp;o:parmesan=1/4 cup",
+  "10=Dice the onion, carrots and celery, mince the garlic, and strip and chop the kale.|8=Cook the onion, carrots and celery in the olive oil until soft.|1=Add the garlic, rosemary, thyme and chili flakes and stir until fragrant.|20=Add the tomatoes, broth and drained beans and simmer, mashing a cup of beans against the side of the pot to thicken the soup.|8=Add the kale and simmer until tender, then season with salt and pepper.|1=Serve drizzled with olive oil and sprinkled with grated parmesan.",
+  "洋蔥、紅蘿蔔和西洋芹切丁，蒜切末，羽衣甘藍去梗切碎。|用橄欖油把洋蔥、紅蘿蔔和西洋芹炒軟。|加入蒜末、迷迭香、百里香和辣椒片炒香。|加入番茄、高湯和瀝乾的白豆燉煮，把約一杯白豆壓碎在鍋邊讓湯變濃稠。|加入羽衣甘藍煮軟，用鹽和胡椒調味。|上桌前淋上橄欖油，撒上帕瑪森起司。",
+  "Tuscan white bean soup");
