@@ -718,3 +718,105 @@ W("Tuscan White Bean and Kale Soup","托斯卡尼白豆羽衣甘藍湯","Italian
   "10=Dice the onion, carrots and celery, mince the garlic, and strip and chop the kale.|8=Cook the onion, carrots and celery in the olive oil until soft.|1=Add the garlic, rosemary, thyme and chili flakes and stir until fragrant.|20=Add the tomatoes, broth and drained beans and simmer, mashing a cup of beans against the side of the pot to thicken the soup.|8=Add the kale and simmer until tender, then season with salt and pepper.|1=Serve drizzled with olive oil and sprinkled with grated parmesan.",
   "洋蔥、紅蘿蔔和西洋芹切丁，蒜切末，羽衣甘藍去梗切碎。|用橄欖油把洋蔥、紅蘿蔔和西洋芹炒軟。|加入蒜末、迷迭香、百里香和辣椒片炒香。|加入番茄、高湯和瀝乾的白豆燉煮，把約一杯白豆壓碎在鍋邊讓湯變濃稠。|加入羽衣甘藍煮軟，用鹽和胡椒調味。|上桌前淋上橄欖油，撒上帕瑪森起司。",
   "Tuscan white bean soup");
+// Week of 2026-12-14
+ZING({"grass jelly powder":"仙草粉","salted duck eggs":"鹹鴨蛋","mi tai mu":"米苔目","mung beans":"綠豆","dried anchovies":"小魚乾（江魚仔）","spam":"午餐肉","mochi":"日式年糕（切餅）","rib roast":"帶骨肋眼牛肉（整塊）","horseradish":"辣根醬"});
+W("Taiwanese Egg Cakes","雞蛋糕","Taiwanese","kids street snack dessert",1,4,260,
+  "p:eggs=3 whole;s:sugar=1/3 cup;s:honey=1 tbsp;o:flour=1 cup;s:baking powder=1 tsp;o:milk=1/3 cup;s:butter=2 tbsp;s:vanilla=1/2 tsp;s:oil=1 tbsp",
+  "5=Beat the eggs, sugar and honey until pale and foamy.|3=Sift in the flour and baking powder and fold until smooth, then stir in the milk, melted butter and vanilla.|20=Cover and rest the batter.|3=Heat an egg-cake mold (or aebleskiver or mini-muffin pan) over medium-low heat and brush lightly with oil.|15=Fill each cavity about 80% full, close or cover and cook 2-3 minutes per side until golden and springy, working in batches.",
+  "雞蛋、糖和蜂蜜打到顏色變淺、起泡。|篩入麵粉和泡打粉拌勻，再拌入牛奶、融化奶油和香草精。|蓋上靜置麵糊。|雞蛋糕模具（或章魚燒盤、迷你馬芬模）以中小火預熱，薄刷一層油。|每格倒入約八分滿，蓋上後每面烤2到3分鐘至金黃有彈性，分批完成。",
+  "雞蛋糕");
+W("Hot Grass Jelly Dessert","燒仙草","Taiwanese","dessert comfort",1,6,250,
+  "o:grass jelly powder=1.75 oz;s:brown sugar=1/2 cup;o:red beans=1/2 cup;v:peanuts=1/2 cup;o:tapioca pearls=1/2 cup;s:sugar=1/3 cup",
+  "240=Soak the red beans and raw peanuts in separate bowls of water.|60=Simmer the red beans and peanuts separately until soft, then stir half the sugar into each.|25=Boil the tapioca pearls until clear, then cover and let them sit 10 minutes and drain.|8=Whisk the grass jelly powder into 1 cup cold water; bring 5 cups water and the brown sugar to a boil, stream in the slurry and stir until thick and glossy.|2=Ladle the hot grass jelly into bowls and top with red beans, peanuts and tapioca pearls.",
+  "紅豆和生花生分別泡水。|紅豆和花生分別煮到軟爛，各拌入一半的糖。|粉圓煮到透明，關火燜10分鐘後瀝乾。|仙草粉加1杯冷水調勻；5杯水加黑糖煮滾，倒入仙草粉漿攪拌到濃稠發亮。|熱仙草舀入碗中，放上紅豆、花生和粉圓。",
+  "燒仙草");
+W("Taro Cake","芋粿","Taiwanese","breakfast snack comfort",2,8,230,
+  "v:taro=1 lb;o:rice flour=2 cups;s:cornstarch=2 tbsp;p:ground pork=4 oz;p:dried shrimp=2 tbsp;v:shiitake=4 whole;v:shallot=4 whole;s:soy sauce=1 tbsp;s:five-spice=1/4 tsp;s:white pepper=1/2 tsp;s:salt=1 tsp;s:sugar=1 tsp;s:oil=3 tbsp",
+  "30=Soak the dried shrimp and shiitake; peel and dice the taro, slice the shallots and chop the shrimp and mushrooms.|8=Fry the shallots in the oil until golden, add the shrimp, shiitake and pork and stir-fry until fragrant, then add the taro, soy sauce, five-spice, pepper, salt and sugar and cook 3 minutes.|5=Whisk the rice flour and cornstarch with 2 1/2 cups water, pour into the pan and stir over low heat until it becomes a thick paste.|50=Spread into a greased 8-in pan and steam over high heat until a chopstick comes out clean.|60=Cool completely so it sets firm.|10=Slice and pan-fry until golden on both sides; serve with soy paste or chili sauce.",
+  "蝦米和香菇泡軟；芋頭去皮切丁，紅蔥頭切片，蝦米和香菇切碎。|用油把紅蔥頭炸到金黃，加入蝦米、香菇和絞肉炒香，再加入芋頭、醬油、五香粉、胡椒、鹽和糖炒3分鐘。|在來米粉和太白粉加2½杯水調勻，倒入鍋中以小火攪拌成濃稠糊狀。|倒入抹油的8吋模中抹平，大火蒸到筷子插入不沾黏。|完全放涼定型。|切片後煎到兩面金黃，搭配醬油膏或辣椒醬。",
+  "芋粿");
+W("Bitter Melon with Salted Egg Yolk","金沙苦瓜","Taiwanese","comfort",1,3,220,
+  "v:bitter melon=1 whole;p:salted duck eggs=3 whole;v:garlic=2 cloves;v:scallion=1 stalks;s:oil=2 tbsp;s:salt=1/2 tsp;s:sugar=1/2 tsp",
+  "8=Steam the salted duck eggs, then separate and mash the yolks and chop the whites.|5=Halve the bitter melon, scrape out the seeds and white pith and slice thinly; mince the garlic and chop the scallion.|2=Blanch the bitter melon in salted boiling water for 1 minute and drain well.|3=Heat the oil over low heat and stir the mashed yolks until foamy and sandy.|3=Add the garlic, bitter melon and chopped whites and toss over high heat until coated; season with sugar, a pinch of salt and scallion.",
+  "鹹鴨蛋蒸熟，蛋黃壓碎，蛋白切碎。|苦瓜剖半，刮除籽和白膜後切薄片；蒜切末，蔥切花。|苦瓜放入加鹽的滾水汆燙1分鐘，瀝乾。|小火熱油，下蛋黃泥炒到起泡呈沙狀。|加入蒜末、苦瓜和蛋白碎，大火翻炒到均勻裹上；加糖、少許鹽和蔥花調味。",
+  "金沙苦瓜");
+W("Mi Tai Mu Noodle Soup","米苔目湯","Taiwanese","noodle soup street comfort",1,4,330,
+  "o:mi tai mu=1 lb;p:pork shoulder=6 oz;o:chicken broth=6 cups;v:shallot=4 whole;v:garlic chives=1 handful;v:bean sprouts=4 oz;s:oil=2 tbsp;s:soy sauce=1 tbsp;s:salt=1/2 tsp;s:white pepper=1/4 tsp;v:celery=1 stalks",
+  "5=Slice the pork thinly, slice the shallots, cut the chives into 1-in lengths and dice the celery.|6=Fry the shallots in the oil until golden and crisp; lift out and keep the shallot oil.|10=Bring the broth to a boil, add the pork and soy sauce and simmer until the pork is cooked.|4=Add the rinsed mi tai mu and bean sprouts and cook until hot through, then add the chives.|1=Season with salt and white pepper and serve topped with fried shallots, a little shallot oil and celery.",
+  "豬肉切薄片，紅蔥頭切片，韭菜切段，芹菜切末。|用油把紅蔥頭炸到金黃酥脆，撈起留下油蔥油。|高湯煮滾，加入肉片和醬油煮熟。|加入洗過的米苔目和豆芽菜煮熱，再加入韭菜。|以鹽和白胡椒調味，撒上油蔥酥、淋少許油蔥油並放上芹菜末。",
+  "米苔目");
+W("Garlic Clam Chicken Soup","蒜頭蛤蜊雞湯","Taiwanese","soup healthy comfort protein",1,4,300,
+  "p:chicken drumsticks=2 lb;v:garlic=30 cloves;p:clams=1 lb;v:ginger=4 slices;s:rice wine=2 tbsp;s:oil=1 tbsp;s:salt=1 tsp",
+  "60=Soak the clams in salted water in a dark place so they spit out sand.|3=Blanch the chicken in boiling water, then rinse.|5=Fry the peeled garlic in the oil over low heat until lightly golden.|40=Put the chicken, garlic and ginger in a pot with 8 cups water and simmer gently until the chicken is tender.|4=Add the clams and cook just until they open.|1=Season with salt and rice wine and serve hot.",
+  "蛤蜊泡鹽水放在陰暗處吐沙。|雞肉汆燙後洗淨。|去皮蒜頭用少許油以小火煎到微黃。|雞肉、蒜頭和薑片放入鍋中加8杯水，小火燉到雞肉軟嫩。|加入蛤蜊煮到開口即可。|加鹽和米酒調味，趁熱享用。",
+  "蒜頭蛤蜊雞湯");
+W("Stir-Fried Pork with Dried Tofu","豆干炒肉絲","Taiwanese","protein comfort",1,3,300,
+  "p:pork tenderloin=8 oz;o:dried tofu=6 pieces;v:celery=2 stalks;v:chili pepper=1 whole;v:garlic=2 cloves;s:soy sauce=2 tbsp;s:rice wine=1 tbsp;s:cornstarch=1 tsp;s:sugar=1/2 tsp;s:oil=2 tbsp;s:white pepper=1/4 tsp",
+  "5=Cut the pork, dried tofu and celery into thin strips, slice the chili and mince the garlic.|10=Marinate the pork with 1 tbsp soy sauce, the rice wine and cornstarch.|3=Stir-fry the pork in the oil until it changes color, then push aside.|3=Add the garlic, chili and dried tofu and stir-fry until the tofu is lightly browned.|2=Add the celery, remaining soy sauce, sugar, pepper and a splash of water and toss until the celery is crisp-tender.",
+  "豬肉、豆干和芹菜切絲，辣椒切片，蒜切末。|豬肉絲用1大匙醬油、米酒和太白粉醃好。|熱油炒肉絲到變色，撥到一旁。|加入蒜末、辣椒和豆干炒到豆干微焦。|加入芹菜、剩下的醬油、糖、胡椒和少許水，翻炒到芹菜脆嫩即可。",
+  "豆干炒肉絲");
+W("Eight Treasure Congee","八寶粥","Taiwanese","breakfast healthy dessert mealprep",1,6,230,
+  "o:glutinous rice=1/3 cup;o:red beans=1/4 cup;o:mung beans=1/4 cup;v:peanuts=1/4 cup;o:oats=1/4 cup;v:red dates=8 pieces;v:dried longan=1/4 cup;s:rock sugar=1/3 cup",
+  "180=Rinse and soak the red beans, mung beans, peanuts and glutinous rice.|40=Simmer the beans and peanuts in 10 cups water until they begin to soften.|40=Add the glutinous rice, oats and red dates and simmer, stirring often, until thick and creamy.|10=Stir in the dried longan and rock sugar and cook until the sugar dissolves.",
+  "紅豆、綠豆、花生和糯米洗淨泡水。|豆類和花生加10杯水小火煮到開始變軟。|加入糯米、燕麥和紅棗，經常攪拌，煮到濃稠綿密。|加入桂圓肉和冰糖煮到糖融化。",
+  "八寶粥");
+W("Mala Xiang Guo (Sichuan Spicy Stir-Fry Pot)","麻辣香鍋","Sichuan","spicy protein seafood",2,4,480,
+  "p:chicken thigh=8 oz;p:shrimp=8 oz;v:lotus root=6 oz;v:potato=1 whole;v:wood ear=1 handful;v:celery=2 stalks;v:bean sprouts=4 oz;s:doubanjiang=2 tbsp;s:dried chili=15 whole;s:sichuan peppercorn=1 tbsp;v:garlic=6 cloves;v:ginger=1 in;s:soy sauce=1 tbsp;s:sugar=1 tsp;s:oil=1/3 cup;s:sesame seeds=1 tsp;v:cilantro=1 handful",
+  "15=Soak the wood ear, cut the chicken into bite-size pieces, peel the shrimp, slice the lotus root and potato, cut the celery and dried chilies into sections and slice the garlic and ginger.|6=Blanch the potato and lotus root for 3 minutes, then the wood ear and bean sprouts for 1 minute, and drain well.|6=Fry the chicken in half the oil until golden and cooked, add the shrimp for the last minute and remove.|4=Add the remaining oil, fry the peppercorns and dried chilies over low heat, then add the doubanjiang, garlic and ginger and fry until red and fragrant.|3=Return everything with the celery, soy sauce and sugar and toss over high heat until coated.|1=Sprinkle with sesame seeds and cilantro.",
+  "木耳泡發，雞肉切塊，蝦去殼，蓮藕和馬鈴薯切片，芹菜和乾辣椒切段，蒜和薑切片。|馬鈴薯和蓮藕汆燙3分鐘，再燙木耳和豆芽菜1分鐘，瀝乾。|用一半的油把雞肉煎到金黃熟透，最後1分鐘加入蝦仁，盛起。|加入剩下的油，小火炒花椒和乾辣椒，再加豆瓣醬、蒜和薑炒出紅油。|放回所有食材，加芹菜、醬油和糖，大火翻炒均勻。|撒上芝麻和香菜。",
+  "麻辣香鍋");
+W("Steamed Chicken with Shiitake and Red Dates","紅棗冬菇蒸雞","Cantonese","healthy protein rice",1,4,320,
+  "p:chicken thigh=1.5 lb;v:shiitake=6 whole;v:red dates=6 pieces;v:ginger=1 in;v:scallion=2 stalks;s:oyster sauce=1 tbsp;s:soy sauce=1 tbsp;s:shaoxing wine=1 tbsp;s:sugar=1/2 tsp;s:cornstarch=2 tsp;s:sesame oil=1 tsp",
+  "30=Soak the dried shiitake in warm water until soft.|8=Cut the chicken into bite-size pieces, slice the shiitake, pit and halve the dates and shred the ginger.|20=Mix the chicken with the oyster sauce, soy sauce, wine, sugar, cornstarch, sesame oil and 2 tbsp mushroom water and marinate.|15=Spread on a shallow plate with the shiitake, dates and ginger on top and steam over high heat until cooked through.|1=Scatter with chopped scallion and serve with rice.",
+  "乾香菇用溫水泡軟。|雞肉切塊，香菇切片，紅棗去核對半切，薑切絲。|雞肉加蠔油、醬油、紹興酒、糖、太白粉、麻油和2大匙香菇水拌勻醃製。|鋪在淺盤上，放上香菇、紅棗和薑絲，大火蒸到熟透。|撒上蔥花，搭配白飯。",
+  "冬菇蒸雞");
+W("Shanghai Stir-Fried Rice Cakes","上海炒年糕","Shanghainese","comfort festive",1,3,450,
+  "o:rice cakes=1 lb;p:pork tenderloin=6 oz;v:napa cabbage=8 oz;v:shiitake=4 whole;v:scallion=2 stalks;s:soy sauce=2 tbsp;s:dark soy sauce=1 tsp;s:shaoxing wine=1 tbsp;s:cornstarch=1 tsp;s:sugar=1 tsp;s:oil=3 tbsp",
+  "30=Soak the sliced rice cakes in water if hard; soak the dried shiitake.|10=Shred the pork and marinate with 1 tsp soy sauce, the wine and cornstarch; slice the cabbage and shiitake.|3=Stir-fry the pork in half the oil until it changes color and remove.|4=Add the remaining oil and stir-fry the cabbage and shiitake until wilted.|4=Add the drained rice cakes, the remaining soy sauces, sugar and 1/3 cup water, cover and cook until the rice cakes are soft.|2=Return the pork, add the scallions and toss until the sauce clings.",
+  "年糕片若較硬先泡水；乾香菇泡軟。|豬肉切絲，用1小匙醬油、紹興酒和太白粉醃好；白菜和香菇切絲。|用一半的油炒肉絲到變色，盛起。|加入剩下的油，炒白菜和香菇到軟。|加入瀝乾的年糕、其餘醬油、老抽、糖和1/3杯水，蓋上煮到年糕軟。|放回肉絲，加入蔥段，翻炒到醬汁裹上即可。",
+  "上海炒年糕");
+W("Pork and Garlic Chive Dumplings","韭菜豬肉水餃","Northern Chinese","dumpling festive mealprep kids",2,5,480,
+  "o:dumpling wrappers=50 pieces;p:ground pork=1 lb;v:garlic chives=8 oz;v:ginger=1 in;v:scallion=2 stalks;s:soy sauce=2 tbsp;s:shaoxing wine=1 tbsp;s:sesame oil=2 tbsp;s:salt=1 tsp;s:white pepper=1/4 tsp;s:black vinegar=3 tbsp;v:garlic=2 cloves",
+  "10=Soak the ginger and scallion in 1/3 cup water; stir the soy sauce, wine, salt and pepper into the pork, then beat in the ginger-scallion water a little at a time, stirring in one direction until sticky.|10=Wash, dry and finely chop the chives, toss them with the sesame oil and fold into the pork.|40=Place a spoonful of filling on each wrapper, fold and pinch the edges tightly closed.|10=Boil in batches, adding a cup of cold water each time it returns to a boil, twice, until the dumplings float and are cooked through.|2=Mix the black vinegar with minced garlic for dipping and serve.",
+  "薑和蔥泡在1/3杯水中；醬油、紹興酒、鹽和胡椒拌入絞肉，再分次加入蔥薑水，朝同一方向攪打到黏稠。|韭菜洗淨擦乾切碎，先拌上麻油再拌入肉餡。|每張餃子皮放一匙餡，對折捏緊封口。|分批下鍋煮，水滾後加一杯冷水，重複兩次，煮到水餃浮起熟透。|黑醋加蒜末調成沾醬，即可上桌。",
+  "韭菜水餃");
+W("Hunan Dry Pot Cauliflower","乾鍋花椰菜","Hunan","spicy comfort",1,4,260,
+  "v:cauliflower=1 heads;p:pork belly=4 oz;s:dried chili=8 whole;v:chili pepper=2 whole;v:garlic=5 cloves;v:scallion=2 stalks;s:soy sauce=1 tbsp;s:oyster sauce=1 tbsp;s:rice wine=1 tbsp;s:sugar=1/2 tsp;s:salt=1/4 tsp;s:oil=2 tbsp",
+  "10=Break the cauliflower into small florets, soak in salted water, then drain well; slice the pork belly thinly, slice the garlic and chilies and cut the scallions into sections.|5=Fry the pork belly in the oil over medium heat until the fat renders and the edges crisp.|1=Add the garlic, dried chilies, fresh chilies and scallion whites and stir until fragrant.|8=Add the cauliflower and stir-fry over high heat until charred in spots and crisp-tender.|2=Add the soy sauce, oyster sauce, rice wine, sugar and salt, toss, add the scallion greens and serve sizzling.",
+  "花椰菜切小朵泡鹽水後瀝乾；五花肉切薄片，蒜和辣椒切片，蔥切段。|五花肉用油以中火煸出油脂、邊緣焦香。|加入蒜片、乾辣椒、辣椒和蔥白炒香。|加入花椰菜大火翻炒，炒到表面微焦、口感脆嫩。|加醬油、蠔油、米酒、糖和鹽拌炒，放入蔥綠，趁熱上桌。",
+  "干锅花菜");
+W("Hong Kong Pineapple Bun","菠蘿包","Hong Kong","breakfast kids snack",3,10,300,
+  "o:flour=3 3/4 cups;s:yeast=2 tsp;s:sugar=1/2 cup;p:eggs=2 whole;o:milk=3/4 cup;s:butter=7 tbsp;s:salt=1/2 tsp;o:milk powder=1 tbsp;s:powdered sugar=1/3 cup;s:baking powder=1/2 tsp",
+  "15=Mix 3 cups flour, 1/4 cup sugar, the yeast, salt, 1 egg and the warm milk, then knead in 3 tbsp soft butter until smooth and elastic.|60=Cover and let rise until doubled.|8=Cream 1/4 cup butter with the powdered sugar and remaining sugar, beat in 1 egg yolk, then mix in 3/4 cup flour, the milk powder and baking powder to a soft dough and chill.|40=Divide the dough into 10 balls and let rise again until puffy; preheat the oven to 350°F.|10=Press the topping into thin discs, lay one over each bun, score a crisscross pattern and brush with the leftover egg white.|18=Bake until the tops are golden and crackled.",
+  "3杯麵粉、1/4杯糖、酵母、鹽、1顆蛋和溫牛奶混合，再揉入3大匙軟化奶油，揉到光滑有彈性。|蓋好發酵到兩倍大。|1/4杯奶油和糖粉、剩下的糖打發，加入1顆蛋黃，再拌入3/4杯麵粉、奶粉和泡打粉成軟麵團，冷藏備用。|麵團分成10份滾圓，進行第二次發酵到膨鬆；烤箱預熱至175°C。|酥皮壓成薄片，蓋在每個麵包上，劃出菱格紋，刷上剩下的蛋白。|烤到表面金黃龜裂。",
+  "菠蘿包");
+W("Ozoni (Japanese New Year Mochi Soup)","日式雜煮年糕湯","Japanese","soup festive comfort",1,4,260,
+  "o:dashi=4 cups;p:chicken thigh=6 oz;o:mochi=4 pieces;v:daikon=2 in;v:carrot=1/2 whole;v:spinach=1 handful;p:fish cake=8 slices;s:soy sauce=1 tbsp;s:sake=1 tbsp;s:salt=1/2 tsp",
+  "8=Cut the chicken into small pieces, slice the daikon and carrot thinly, and blanch the spinach, squeeze dry and cut into lengths.|12=Simmer the dashi with the chicken, daikon and carrot until the vegetables are tender, skimming any foam.|1=Season with the soy sauce, sake and salt.|8=Toast the mochi in a toaster oven or dry pan until puffed and lightly browned.|2=Place the mochi in bowls, ladle the soup over and top with spinach and fish cake slices.",
+  "雞肉切小塊，白蘿蔔和紅蘿蔔切薄片，菠菜燙過擠乾切段。|高湯加雞肉、白蘿蔔和紅蘿蔔小火煮到蔬菜軟，撈除浮沫。|加醬油、清酒和鹽調味。|年糕用小烤箱或乾鍋烤到膨起微焦。|年糕放入碗中，淋上熱湯，放上菠菜和魚板片。",
+  "お雑煮");
+W("Budae Jjigae (Korean Army Stew)","韓式部隊鍋","Korean","soup spicy comfort onepot noodle",1,3,620,
+  "p:spam=6 oz;p:sausages=2 whole;v:kimchi=1 cup;o:ramen noodles=1 pack;p:tofu=1/2 block;v:onion=1/2 whole;v:enoki=1 pack;v:scallion=2 stalks;o:baked beans=2 tbsp;o:cheddar=1 slices;o:chicken broth=4 cups;s:gochujang=1 tbsp;s:chili flakes=1 tbsp;s:soy sauce=1 tbsp;v:garlic=3 cloves;s:sugar=1 tsp",
+  "3=Mix the gochujang, chili flakes, soy sauce, minced garlic and sugar into a sauce.|10=Slice the spam, sausages, tofu and onion, trim the enoki and cut the scallions.|8=Arrange everything except the noodles and cheese in a wide shallow pot with the kimchi and baked beans, spoon the sauce in the middle, pour in the broth and bring to a boil.|5=Simmer until the flavours come together.|3=Add the ramen noodles and cook until just tender.|1=Lay the cheese slice on top, scatter with scallions and serve from the pot.",
+  "韓式辣醬、辣椒粉、醬油、蒜末和糖調成醬。|午餐肉、香腸、豆腐和洋蔥切片，金針菇去根，蔥切段。|除了泡麵和起司外，將所有食材連同泡菜和焗豆排入寬淺鍋，醬放中間，倒入高湯煮滾。|小火煮到味道融合。|加入泡麵煮到剛好軟。|放上起司片，撒上蔥花，直接上桌。",
+  "budae jjigae");
+W("Nasi Lemak","椰漿飯","Malaysian","rice spicy street",2,4,650,
+  "o:rice=2 cups;o:coconut milk=1 cup;v:pandan leaves=3 pieces;v:ginger=3 slices;s:salt=1 1/2 tsp;s:dried chili=15 whole;v:shallot=6 whole;v:garlic=3 cloves;p:dried anchovies=1 cup;s:tamarind paste=2 tbsp;s:sugar=2 tbsp;s:oil=1/2 cup;p:eggs=4 whole;v:cucumber=1 whole;v:peanuts=1/2 cup",
+  "20=Soak the dried chilies in hot water; rinse the rice.|25=Cook the rice with the coconut milk, 1 1/4 cups water, knotted pandan leaves, ginger and 1 tsp salt.|6=Fry the anchovies and peanuts separately in the oil until crisp and drain.|20=Blend the drained chilies, shallots and garlic to a paste and fry in 1/4 cup of the oil over low heat, stirring, until dark red and the oil separates.|5=Add the tamarind, sugar, remaining salt and half the anchovies to make the sambal.|10=Hard-boil the eggs and halve them; slice the cucumber.|3=Serve the rice with sambal, egg, cucumber, crispy anchovies and peanuts.",
+  "乾辣椒用熱水泡軟；米洗淨。|米加椰奶、1¼杯水、打結的斑蘭葉、薑片和1小匙鹽煮成飯。|小魚乾和花生分別用油炸到酥脆，瀝油。|瀝乾的辣椒、紅蔥頭和蒜打成泥，用1/4杯油小火不停拌炒，炒到深紅色、油水分離。|加入羅望子醬、糖、剩下的鹽和一半的小魚乾，做成參巴辣醬。|雞蛋煮成全熟蛋對半切；小黃瓜切片。|椰漿飯搭配參巴醬、雞蛋、小黃瓜、酥脆小魚乾和花生。",
+  "nasi lemak");
+W("Herb-Crusted Prime Rib Roast","香草烤帶骨肋眼","American","festive protein",2,8,720,
+  "p:rib roast=6 lb;v:garlic=8 cloves;s:rosemary=2 tbsp;s:thyme=1 tbsp;s:olive oil=3 tbsp;s:salt=2 tbsp;s:black pepper=1 tbsp;o:sour cream=1/2 cup;s:horseradish=3 tbsp;v:lemon=1/2 whole",
+  "60=Let the salted roast sit at room temperature while the oven heats to 450°F.|5=Mash the garlic, rosemary, thyme, olive oil and pepper into a paste and rub it all over the roast; set it bone-side down in a roasting pan.|20=Roast at 450°F to brown the outside.|90=Lower the oven to 325°F and roast about 13-15 minutes per pound until the centre reads 120-125°F for medium-rare.|25=Tent with foil and rest.|3=Mix the sour cream, horseradish, lemon juice and a pinch of salt into a sauce.|5=Cut the meat from the bones and carve into thick slices; serve with the horseradish sauce.",
+  "抹鹽的牛肋排放在室溫回溫，同時烤箱預熱至230°C。|大蒜、迷迭香、百里香、橄欖油和黑胡椒搗成泥，均勻抹滿整塊肉；骨頭朝下放入烤盤。|以230°C烤到表面上色。|烤箱降至160°C，每磅約烤13到15分鐘，烤到中心溫度49到52°C（三分熟）。|蓋上鋁箔紙靜置。|酸奶油、辣根醬、檸檬汁和少許鹽調成醬。|沿骨頭切下肉，切成厚片，搭配辣根醬。",
+  "prime rib");
+W("Bûche de Noël (Yule Log Cake)","聖誕樹幹蛋糕","French","dessert festive kids",3,10,330,
+  "p:eggs=4 whole;s:sugar=1/2 cup;o:flour=1/2 cup;s:cocoa powder=1/4 cup;s:salt=1 pinch;s:vanilla=1 1/2 tsp;o:cream=1 3/4 cups;s:powdered sugar=3 tbsp;s:chocolate=6 oz",
+  "5=Heat the oven to 400°F and line a 10 x 15 in rimmed pan with greased parchment.|8=Beat the eggs and sugar until thick, pale and tripled in volume, then beat in 1 tsp vanilla.|9=Sift in the flour, cocoa and salt, fold gently, spread evenly in the pan and bake until springy.|45=Turn the hot cake onto a towel dusted with powdered sugar, peel off the paper, roll up with the towel and cool completely.|30=Pour 3/4 cup hot cream over the chopped chocolate, stir until smooth and let cool until spreadable.|10=Whip the remaining cream with 2 tbsp powdered sugar and the remaining vanilla, unroll the cake, spread with the cream and roll it up again.|60=Cut a short piece off one end at an angle and attach as a branch, cover with ganache, drag a fork through to look like bark, chill and dust with powdered sugar snow.",
+  "烤箱預熱至200°C，25×38公分烤盤鋪上抹油的烘焙紙。|雞蛋和糖打到濃稠、顏色變淺、體積膨脹三倍，再加入1小匙香草精。|篩入麵粉、可可粉和鹽輕輕拌勻，倒入烤盤抹平，烤到有彈性。|趁熱將蛋糕倒在撒了糖粉的布巾上，撕掉烘焙紙，連布巾捲起放涼。|3/4杯熱鮮奶油倒在切碎的巧克力上攪拌滑順，放涼到可抹開的稠度。|剩下的鮮奶油加2大匙糖粉和剩下的香草精打發，攤開蛋糕抹上鮮奶油後重新捲起。|斜切下一小段接在側邊當樹枝，抹上甘納許，用叉子劃出樹皮紋路，冷藏後撒上糖粉當雪花。",
+  "bûche de Noël");
+W("Sausage and Cheese Breakfast Strata","香腸起司早餐烤蛋麵包","American","breakfast festive mealprep kids",1,8,450,
+  "o:bread=8 slices;p:sausages=1 lb;p:eggs=8 whole;o:milk=2 cups;o:cheddar=1 1/2 cups;v:onion=1/2 whole;v:bell pepper=1 whole;s:mustard=1 tsp;s:salt=1/2 tsp;s:black pepper=1/4 tsp;s:butter=1 tbsp",
+  "10=Remove the sausage casings and brown the meat with the diced onion and bell pepper, breaking it up; drain the fat.|5=Butter a 9 x 13 in baking dish, cube the bread and layer it with the sausage mixture and cheese.|5=Whisk the eggs, milk, mustard, salt and pepper, pour over the bread and press down so it soaks in.|480=Cover and refrigerate overnight (at least 2 hours).|50=Bake at 350°F, covered with foil for the first 30 minutes, until puffed, golden and set in the centre.|10=Rest before cutting into squares.",
+  "香腸去腸衣，與切丁的洋蔥和甜椒一起炒熟並壓散，瀝掉多餘油脂。|9×13吋烤盤抹奶油，吐司切丁後與香腸料和起司層層鋪好。|雞蛋、牛奶、芥末醬、鹽和胡椒打勻，倒在麵包上並壓一壓讓它吸收。|蓋好冷藏一夜（至少2小時）。|以175°C烘烤，前30分鐘蓋鋁箔紙，烤到膨起金黃、中心凝固。|靜置後切塊享用。",
+  "breakfast strata");
